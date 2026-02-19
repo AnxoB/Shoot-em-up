@@ -1,0 +1,4 @@
+repository "Shoot-em up/Shoot-em up@6872797088293@cloud"
+  path "/"
+    br "/main"
+    co "/main"
